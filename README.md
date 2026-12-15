@@ -49,6 +49,8 @@ está disponible para sesiones con acceso a GitHub.
 
 2. Añade la instrucción base y el [bloque de copia local](adapters/README.md#instrucción-para-una-copia-local)
    donde indique tu adaptador. Usa la ruta absoluta a tu copia de PAIS.
+   En Codex puedes sustituir ambos bloques por la [versión compacta](adapters/codex.md#contexto-global-compacto)
+   y consultar las reglas especializadas con `$pais` cuando corresponda.
 3. Conserva el catálogo y los perfiles dentro de `projects/` para que el
    agente pueda seguir los enlaces desde el catálogo. Al actualizar la copia,
    usa una misma revisión de Git para todos los documentos.

@@ -5,15 +5,18 @@ description: Aplica Personal AI Standard (PAIS) al adaptar el idioma y la redacc
 
 # Personal AI Standard
 
-1. Lee [BOOTSTRAP.md](references/BOOTSTRAP.md) y resuelve sus referencias
-   desde el directorio `references/` de esta skill.
-2. Para una tarea de proyecto, usa el catálogo adjunto y carga solo los
-   perfiles pertinentes. Compara el host, propietario y repositorio completos.
-   Las entradas de catálogo con el formato GitHub propietario/repositorio
-   corresponden a repositorios en GitHub. Contrasta sus reglas con fuentes que
-   ya estén disponibles en el entorno de trabajo o como archivos adjuntos.
-3. Si falta una fuente, indica la limitación y aplica las reglas disponibles.
-   Mantén las preferencias permanentes hasta que el usuario apruebe un cambio.
-
-Las referencias están incluidas en el paquete. Trabaja con esos archivos y
-con el contexto que ya esté disponible en la sesión.
+1. Si la sesión identifica una copia local de PAIS accesible, úsala. En otro
+   caso, usa [BOOTSTRAP.md](references/BOOTSTRAP.md) y la carpeta `references/`
+   del paquete. Resuelve los documentos desde una sola raíz por revisión.
+2. Aplica `BOOTSTRAP.md`, `CORE.md` y `LANGUAGE.md`. Reutiliza los documentos
+   ya leídos en esta sesión mientras sigan vigentes.
+3. Consulta `WRITING.md` para comunicación, redacción o documentación y
+   `FEEDBACK.md` para evaluar o evolucionar el estándar.
+4. Para tareas de proyecto, consulta `projects/README.md`. Compara el host,
+   propietario y repositorio completos. Las entradas `GitHub propietario/repositorio`
+   corresponden a GitHub. Lee solo el `PROJECT_RULES.md` de cada proyecto
+   implicado que figure en el catálogo. Contrasta sus reglas con las fuentes
+   disponibles en el entorno o adjuntas.
+5. Si falta una fuente, informa de la limitación y aplica las reglas disponibles.
+   Respeta los controles de ejecución y exige aprobación explícita antes de
+   cambiar el catálogo, las reglas o las preferencias permanentes.

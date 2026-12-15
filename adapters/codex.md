@@ -1,13 +1,34 @@
 # Codex
 
-1. Añade la [instrucción base y la referencia local](README.md#instrucción-para-una-copia-local)
-   a `~/.codex/AGENTS.md` o al archivo equivalente bajo `CODEX_HOME`. Si
-   existe un `AGENTS.override.md` global con contenido, añade el bloque
-   allí. Codex elige el primero de esos archivos que tenga contenido.
+1. Usa el [bloque compacto](#contexto-global-compacto) en `~/.codex/AGENTS.md`
+   o su equivalente bajo `CODEX_HOME`. Si existe un `AGENTS.override.md` global
+   con contenido, úsalo en su lugar.
 2. [Exporta la skill](README.md#exportar-e-instalar-la-skill) y descomprime
    `pais.zip` en `~/.agents/skills/pais/`.
 3. Abre una sesión nueva fuera de PAIS. Comprueba las instrucciones
    globales y selecciona `$pais` si quieres invocar la skill de forma explícita.
+
+## Contexto global compacto
+
+Sustituye `RUTA_ABSOLUTA_A_PAIS` por la ruta de tu copia local. Si ya tienes
+las instrucciones base y la referencia local de PAIS, reemplaza solo esas
+dos secciones. Conserva las reglas de otros proyectos y herramientas.
+
+```text
+# Personal AI Standard (PAIS)
+
+Usa español neutro. Respeta mis instrucciones, mi voz y las convenciones del proyecto.
+Distingue hechos de supuestos, aporta evidencia y prioriza corrección, simplicidad y seguridad.
+Respeta los controles y pide aprobación explícita antes de cambiar reglas permanentes.
+Al iniciar, lee `RUTA_ABSOLUTA_A_PAIS/BOOTSTRAP.md` y aplica `CORE.md` y `LANGUAGE.md` de esa copia.
+Usa `$pais` para redacción, evaluación del estándar o reglas de proyecto. Reutiliza lo ya leído.
+Si falta una fuente, avisa y aplica las instrucciones disponibles.
+```
+
+Comprueba en una sesión nueva que una consulta general omita los perfiles.
+En una tarea de proyecto, verifica que solo se consulte el perfil correspondiente
+si figura en el catálogo. Si la skill no está instalada, sigue las referencias
+de `BOOTSTRAP.md` en la copia local.
 
 Para una sesión remota, configura la copia y las instrucciones donde se
 ejecute Codex, o usa una skill disponible para esa sesión.
