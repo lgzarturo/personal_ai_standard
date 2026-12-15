@@ -2,6 +2,12 @@
 
 ## Sin publicar
 
+### Cambiado
+
+- El adaptador de Codex ofrece un bloque global compacto. La skill `pais`
+  reutiliza las reglas vigentes de la sesión y consulta solo las referencias
+  necesarias para cada tarea.
+
 ## v0.1.0 — 2026-11-26
 
 ### Añadido
