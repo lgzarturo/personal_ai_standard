@@ -67,6 +67,18 @@ Consulta los [escenarios de calibración](calibration/README.md) para evaluar
 la selección de idioma, el descubrimiento de proyectos, la precedencia de
 instrucciones y el consumo de contexto.
 
+## Validación local
+
+Ejecuta `python -B -m unittest discover -s tests -v` desde la raíz con Python 3.12.
+La suite usa la biblioteca estándar y no necesita red. El check `validate-pais`
+ejecuta el mismo comando en cada pull request y al actualizar `main`.
+
+Comprueba los enlaces locales y sus secciones en Markdown, las referencias
+del arranque, el catálogo de perfiles, las rutas personales y los dos ZIP
+offline de la skill. El bloque compacto del adaptador Codex ocupa 573 bytes
+en UTF-8 con saltos LF. El límite de 640 bytes permite ajustes breves y
+se mide antes de sustituir la ruta local.
+
 ## Versionado
 
 Las etiquetas de Git con formato `vMAJOR.MINOR.PATCH` identifican las versiones
