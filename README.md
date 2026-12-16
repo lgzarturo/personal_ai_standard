@@ -79,6 +79,32 @@ offline de la skill. El bloque compacto del adaptador Codex ocupa 573 bytes
 en UTF-8 con saltos LF. El límite de 640 bytes permite ajustes breves y
 se mide antes de sustituir la ruta local.
 
+## Presupuesto de contexto
+
+En un entorno virtual con Python 3.12, ejecuta desde la raíz lo siguiente.
+
+```sh
+python -m pip install --only-binary=:all: tiktoken==0.13.0
+python scripts/context_budget.py
+```
+
+La medición usa `o200k_base` y saltos LF. La primera ejecución puede descargar
+el vocabulario. Para medir también el archivo global, añade
+`--global-file RUTA_A_AGENTS_MD`. El script cuenta los tokens localmente y solo
+imprime cantidades. La CI mide el bloque del adaptador en un entorno aislado.
+La skill y la suite estándar siguen funcionando sin instalar el contador.
+
+El bloque admite hasta 200 tokens y 640 bytes. El archivo global admite
+1200 tokens. En cada PR se compara el bloque con el SHA de la rama base.
+Para reproducir la comparación, añade `--base SHA_COMPLETO`. Si el aumento
+supera el 10 %, explica el motivo en una línea nueva de la sección
+**Sin publicar** de `CHANGELOG.md` con el prefijo `- Context-budget:`
+y al menos cuatro palabras y veinte caracteres alfanuméricos. El revisor
+evalúa el motivo. Los límites absolutos se mantienen.
+
+La CI cancela solo ejecuciones anteriores del mismo PR y conserva el límite
+de cinco minutos. Dependabot revisa las acciones de GitHub semanalmente.
+
 ## Versionado
 
 Las etiquetas de Git con formato `vMAJOR.MINOR.PATCH` identifican las versiones
