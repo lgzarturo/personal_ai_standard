@@ -4,10 +4,16 @@
 
 ### Añadido
 
+- Medición del contexto de Codex, comparación con la base de cada PR,
+  actualizaciones semanales de acciones y cancelación de CI obsoleta del mismo PR.
+
 - Validación automática de los documentos, perfiles, bloque compacto de Codex
   y paquetes offline de PAIS mediante pruebas locales y GitHub Actions.
 
 ### Cambiado
+
+- La skill evita duplicar la coordinación del proyecto y reutiliza solo
+  evidencia vigente sin omitir aprobaciones.
 
 - El adaptador de Codex ofrece un bloque global compacto. La skill `pais`
   reutiliza las reglas vigentes de la sesión y consulta solo las referencias

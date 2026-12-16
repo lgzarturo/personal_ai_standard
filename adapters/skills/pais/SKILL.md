@@ -17,6 +17,10 @@ description: Aplica Personal AI Standard (PAIS) al adaptar el idioma y la redacc
    corresponden a GitHub. Lee solo el `PROJECT_RULES.md` de cada proyecto
    implicado que figure en el catálogo. Contrasta sus reglas con las fuentes
    disponibles en el entorno o adjuntas.
-5. Si falta una fuente, informa de la limitación y aplica las reglas disponibles.
+5. Sigue el flujo de trabajo del proyecto. Si ya existe un coordinador,
+   evita iniciar otro proceso equivalente. Reutiliza evidencia únicamente
+   cuando corresponda a la misma revisión, alcance y configuración. Repite
+   las verificaciones afectadas y conserva todas las aprobaciones exigidas.
+6. Si falta una fuente, informa de la limitación y aplica las reglas disponibles.
    Respeta los controles de ejecución y exige aprobación explícita antes de
    cambiar el catálogo, las reglas o las preferencias permanentes.
