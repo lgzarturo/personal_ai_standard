@@ -2,6 +2,11 @@
 
 ## Sin publicar
 
+### Añadido
+
+- Validación automática de los documentos, perfiles, bloque compacto de Codex
+  y paquetes offline de PAIS mediante pruebas locales y GitHub Actions.
+
 ### Cambiado
 
 - El adaptador de Codex ofrece un bloque global compacto. La skill `pais`
