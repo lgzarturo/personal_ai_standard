@@ -4,6 +4,14 @@
 
 ### Añadido
 
+- Instalador CLI multiplataforma `scripts/install.py` (stdlib de Python 3.9+)
+  para detectar e instalar o desinstalar PAIS en agentes locales de macOS,
+  Linux Fedora y Windows 11 con bloques gestionados idempotentes.
+
+- Descubrimiento dinámico de perfiles `projects/*/PROJECT_RULES.md`, función
+  reutilizable `collect_skill_files()` y bandera `--force` en
+  `adapters/package-skill.py`.
+
 - Medición del contexto de Codex, comparación con la base de cada PR,
   actualizaciones semanales de acciones y cancelación de CI obsoleta del mismo PR.
 
@@ -11,6 +19,11 @@
   y paquetes offline de PAIS mediante pruebas locales y GitHub Actions.
 
 ### Cambiado
+
+- Regla explícita de clarificación en `CORE.md`, la instrucción base de
+  `adapters/README.md`, el bloque compacto de `adapters/codex.md` y
+  `adapters/skills/pais/SKILL.md`: ante dudas relevantes que afecten el plan
+  de acción, el agente debe preguntar antes de ejecutar.
 
 - La skill evita duplicar la coordinación del proyecto y reutiliza solo
   evidencia vigente sin omitir aprobaciones.

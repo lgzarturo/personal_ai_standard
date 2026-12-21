@@ -43,17 +43,40 @@ está disponible para sesiones con acceso a GitHub.
 1. Clona el repositorio en una ruta accesible para el agente. Puedes usar
    una sola copia por equipo.
 
-   ```sh
-   git clone https://github.com/lgzarturo/personal_ai_standard.git "$HOME/.pais"
-   ```
+   - **macOS y Linux Fedora (bash/zsh):**
 
-2. Añade la instrucción base y el [bloque de copia local](adapters/README.md#instrucción-para-una-copia-local)
-   donde indique tu adaptador. Usa la ruta absoluta a tu copia de PAIS.
-   En Codex puedes sustituir ambos bloques por la [versión compacta](adapters/codex.md#contexto-global-compacto)
-   y consultar las reglas especializadas con `$pais` cuando corresponda.
+     ```sh
+     git clone https://github.com/lgzarturo/personal_ai_standard.git "$HOME/.pais"
+     python3 "$HOME/.pais/scripts/install.py" --status
+     python3 "$HOME/.pais/scripts/install.py" --agent detected --dry-run
+     python3 "$HOME/.pais/scripts/install.py" --agent detected
+     ```
+
+   - **Windows 11 (PowerShell):**
+
+     ```powershell
+     git clone https://github.com/lgzarturo/personal_ai_standard.git "$HOME\.pais"
+     py "$HOME\.pais\scripts\install.py" --status
+     py "$HOME\.pais\scripts\install.py" --agent detected --dry-run
+     py "$HOME\.pais\scripts\install.py" --agent detected
+     ```
+
+     Si prefieres usar `python` en lugar del lanzador `py`, ambos funcionan
+     igual. El instalador usa solo la biblioteca estándar de Python 3.9+,
+     normaliza la ruta de PAIS con barras `/` y actualiza un bloque gestionado
+     sin borrar tus otras reglas.
+
+2. Si prefieres configurar un agente de forma manual, añade la instrucción base
+   y el [bloque de copia local](adapters/README.md#instrucción-para-una-copia-local)
+   donde indique tu adaptador. En Codex puedes usar la
+   [versión compacta](adapters/codex.md#contexto-global-compacto) y consultar
+   las reglas especializadas con `$pais` cuando corresponda.
+   En Cursor y Muse Code el instalador indica el paso manual pendiente para
+   la interfaz o la CLI propia.
 3. Conserva el catálogo y los perfiles dentro de `projects/` para que el
-   agente pueda seguir los enlaces desde el catálogo. Al actualizar la copia,
-   usa una misma revisión de Git para todos los documentos.
+   agente pueda seguir los enlaces desde el catálogo. Al actualizar la copia
+   con `git pull`, vuelve a ejecutar `scripts/install.py --agent detected`
+   para sincronizar la skill offline y las reglas desde una misma revisión.
 
 ## Adaptadores
 
@@ -75,7 +98,7 @@ ejecuta el mismo comando en cada pull request y al actualizar `main`.
 
 Comprueba los enlaces locales y sus secciones en Markdown, las referencias
 del arranque, el catálogo de perfiles, las rutas personales y los dos ZIP
-offline de la skill. El bloque compacto del adaptador Codex ocupa 573 bytes
+offline de la skill. El bloque compacto del adaptador Codex ocupa 608 bytes
 en UTF-8 con saltos LF. El límite de 640 bytes permite ajustes breves y
 se mide antes de sustituir la ruta local.
 

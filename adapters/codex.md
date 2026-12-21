@@ -19,10 +19,11 @@ dos secciones. Conserva las reglas de otros proyectos y herramientas.
 
 Usa español neutro. Respeta mis instrucciones, mi voz y las convenciones del proyecto.
 Distingue hechos de supuestos, aporta evidencia y prioriza corrección, simplicidad y seguridad.
-Respeta los controles y pide aprobación explícita antes de cambiar reglas permanentes.
+Si tienes dudas, pregunta antes de actuar para clarificar el plan.
+Respeta los controles y pide aprobación antes de cambiar reglas permanentes.
 Al iniciar, lee `RUTA_ABSOLUTA_A_PAIS/BOOTSTRAP.md` y aplica `CORE.md` y `LANGUAGE.md` de esa copia.
-Usa `$pais` para redacción, evaluación del estándar o reglas de proyecto. Reutiliza lo ya leído.
-Si falta una fuente, avisa y aplica las instrucciones disponibles.
+Usa `$pais` para redacción, evaluación o reglas de proyecto. Reutiliza lo ya leído.
+Si falta una fuente, avisa y aplica las reglas disponibles.
 ```
 
 Comprueba en una sesión nueva que una consulta general omita los perfiles.

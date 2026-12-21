@@ -26,9 +26,10 @@ el contenido que ya exista.
 Aplica Personal AI Standard (PAIS). Usa español neutro para la conversación.
 Para cada entregable, sigue mi indicación explícita y las convenciones
 aplicables del proyecto. Distingue hechos de supuestos, apoya tus conclusiones
-en evidencia y prioriza corrección, simplicidad y seguridad. Al redactar,
-conserva mi intención y mi voz. Respeta los controles del entorno y pide
-aprobación antes de convertir una preferencia en una regla permanente.
+en evidencia y prioriza corrección, simplicidad y seguridad. Si tienes dudas
+relevantes, pregunta antes de actuar para clarificar el plan de acción. Al
+redactar, conserva mi intención y mi voz. Respeta los controles del entorno y
+pide aprobación antes de convertir una preferencia en una regla permanente.
 Si está disponible la skill pais, úsala para consultar las reglas detalladas
 de idioma, redacción, retroalimentación o del proyecto.
 ```
@@ -44,6 +45,25 @@ Al iniciar la sesión, lee RUTA_ABSOLUTA_A_PAIS/BOOTSTRAP.md. Resuelve los demá
 documentos desde ese mismo directorio. Si la ruta resulta inaccesible, informa
 de la limitación y aplica las instrucciones disponibles en la sesión.
 ```
+
+## Instalación automática
+
+Desde la raíz de tu copia local de PAIS puedes instalar o actualizar las reglas
+globales y la skill en agentes locales en macOS, Linux Fedora y Windows 11 con
+`scripts/install.py` (solo biblioteca estándar de Python 3.9+):
+
+```sh
+python3 scripts/install.py --status
+python3 scripts/install.py --agent detected --dry-run
+python3 scripts/install.py --agent detected
+```
+
+En Windows 11 usa `python` o `py` en lugar de `python3`. El instalador admite
+`--agent` repetible (`antigravity`, `agy`, `claude-code`, `codex`, `gemini-cli`,
+`opencode`, `cursor`, `muse`, `detected` o `all`), `--uninstall`, `--dry-run`,
+`--home` y `--pais-root`. Para agentes web (`ChatGPT`, `Claude` y
+`Gemini Apps`) sigue usando la [exportación en ZIP](#exportar-e-instalar-la-skill)
+de `package-skill.py` (que admite `--force` para sobrescribir un ZIP previo).
 
 ## Exportar e instalar la skill
 

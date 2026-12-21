@@ -22,5 +22,7 @@ description: Aplica Personal AI Standard (PAIS) al adaptar el idioma y la redacc
    cuando corresponda a la misma revisión, alcance y configuración. Repite
    las verificaciones afectadas y conserva todas las aprobaciones exigidas.
 6. Si falta una fuente, informa de la limitación y aplica las reglas disponibles.
-   Respeta los controles de ejecución y exige aprobación explícita antes de
-   cambiar el catálogo, las reglas o las preferencias permanentes.
+   Ante dudas relevantes que afecten el plan de acción, pregunta al usuario
+   antes de ejecutar. Respeta los controles de ejecución y exige aprobación
+   explícita antes de cambiar el catálogo, las reglas o las preferencias
+   permanentes.
