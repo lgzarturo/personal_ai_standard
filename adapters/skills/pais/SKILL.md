@@ -1,6 +1,6 @@
 ---
 name: pais
-description: Aplica Personal AI Standard (PAIS) al adaptar el idioma y la redacción, consultar reglas de proyecto o evaluar cambios en las preferencias personales.
+description: Úsala siempre antes de redactar, corregir, resumir, traducir o documentar cualquier texto (correos, Slack, docs, reportes, PRs, commits) o al trabajar en un proyecto registrado en PAIS; combínala con otras skills de redacción.
 ---
 
 # Personal AI Standard
@@ -11,7 +11,10 @@ description: Aplica Personal AI Standard (PAIS) al adaptar el idioma y la redacc
 2. Aplica `BOOTSTRAP.md`, `CORE.md` y `LANGUAGE.md`. Reutiliza los documentos
    ya leídos en esta sesión mientras sigan vigentes.
 3. Consulta `WRITING.md` para comunicación, redacción o documentación y
-   `FEEDBACK.md` para evaluar o evolucionar el estándar.
+   `FEEDBACK.md` para evaluar o evolucionar el estándar. Cuando otra skill
+   de redacción también aplique (docs, mensajes de Slack, contenido de
+   marketing, documentación técnica), cárgala además de esta: PAIS define
+   el idioma, la voz y la fidelidad; la otra skill define el formato.
 4. Para tareas de proyecto, consulta `projects/README.md`. Compara el host,
    propietario y repositorio completos. Las entradas `GitHub propietario/repositorio`
    corresponden a GitHub. Lee solo el `PROJECT_RULES.md` de cada proyecto

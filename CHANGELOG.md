@@ -20,6 +20,11 @@
 
 ### Cambiado
 
+- La descripción de `adapters/skills/pais/SKILL.md` nombra las tareas concretas
+  de redacción (correos, Slack, docs, reportes, PRs, commits) para que la skill
+  se active por defecto, y la skill indica combinarse con otras skills de
+  redacción: PAIS define idioma, voz y fidelidad; la otra, el formato.
+
 - Documentación de instalación global directa en cada adaptador local
   (`scripts/install.py --agent <nombre>`), actualización de ZIPs con `--force`
   en adaptadores web y prompt listo para activar PAIS desde cualquier agente.
