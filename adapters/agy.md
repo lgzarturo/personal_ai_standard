@@ -1,5 +1,19 @@
 # Google Antigravity
 
+## Instalación directa
+
+Con tu copia local de PAIS en `$HOME/.pais`, instala o actualiza la regla
+global `always_on` y la skill `pais` en un solo comando (añade `--dry-run`
+para previsualizar):
+
+- **macOS / Linux Fedora:** `python3 "$HOME/.pais/scripts/install.py" --agent agy`
+- **Windows 11 (PowerShell):** `py "$HOME\.pais\scripts\install.py" --agent agy`
+
+Luego comprueba **Customizations → Installed → Skills & Rules** en
+Antigravity App, o `/skills` y `/pais` en la CLI `agy`.
+
+## Instalación manual
+
 1. Crea `~/.gemini/config/rules/pais.md` con este encabezado. Debajo, añade
    la [instrucción base y la referencia a la copia local](README.md#instrucción-para-una-copia-local).
 

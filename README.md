@@ -1,7 +1,10 @@
 # Personal AI Standard
 
 Personal AI Standard (**PAIS**) es un estándar personal de trabajo
-asistido por inteligencia artificial.
+asistido por inteligencia artificial. Actúa como intermediario agnóstico de
+tus preferencias de comunicación, razonamiento e idioma entre tú y cualquier
+agente o arnés: si el agente tiene dudas relevantes, pregunta antes de actuar
+para clarificar el plan de acción.
 
 ## Arquitectura
 
@@ -29,6 +32,29 @@ repositorio Git activo o el contexto inequívoco de la tarea, en ese orden.
 Después consulta el catálogo y carga solo los perfiles relevantes. Si el
 proyecto carece de perfil, aplica PAIS junto con las convenciones locales
 disponibles.
+
+## Activar PAIS directo desde cualquier agente
+
+Si el agente tiene acceso a terminal y archivos locales, puedes pedirle que
+instale y active PAIS de forma global copiando esta instrucción (sustituye
+`AGENTE` por `detected`, `all` o el nombre de tu arnés):
+
+```text
+Instala y activa Personal AI Standard (PAIS) de forma global como intermediario
+de mis preferencias de comunicación. Si no existe ~/.pais, clona
+https://github.com/lgzarturo/personal_ai_standard.git en "$HOME/.pais"
+(en Windows 11 PowerShell: "$HOME\.pais"). Ejecuta scripts/install.py --status
+(con python3 en macOS/Linux Fedora, o py/python en Windows 11) y luego
+--agent AGENTE --dry-run para mostrarme qué archivos se van a crear o
+actualizar. Espera mi confirmación antes de aplicar cambios reales. Cuando
+esté instalado, lee BOOTSTRAP.md desde esa copia y pregunta antes de actuar
+si tienes dudas relevantes para clarificar el plan.
+```
+
+Para agentes web sin terminal ni sistema de archivos, usa la
+[instrucción base permanente](adapters/README.md#instrucción-base-permanente)
+o la [referencia remota](adapters/README.md#instrucción-para-acceso-remoto)
+junto con la skill offline exportada por `adapters/package-skill.py`.
 
 ## Instrucción global portable
 

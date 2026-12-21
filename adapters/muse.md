@@ -1,5 +1,18 @@
 # Muse Code
 
+## Instalación directa (reglas)
+
+Con tu copia local de PAIS en `$HOME/.pais`, instala o actualiza el bloque
+gestionado en `~/.config/muse/AGENTS.md` (respeta `XDG_CONFIG_HOME`; añade
+`--dry-run` para previsualizar):
+
+- **macOS / Linux Fedora:** `python3 "$HOME/.pais/scripts/install.py" --agent muse`
+- **Windows 11 (PowerShell):** `py "$HOME\.pais\scripts\install.py" --agent muse`
+
+La skill se instala con la CLI propia de Muse Code (paso 2 abajo).
+
+## Instalación manual
+
 1. Añade la [instrucción base y la referencia local](README.md#instrucción-para-una-copia-local)
    a `~/.config/muse/AGENTS.md` o a `$XDG_CONFIG_HOME/muse/AGENTS.md` si
    configuraste esa ruta. Muse Code carga las reglas de usuario en todos

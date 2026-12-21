@@ -11,7 +11,8 @@
 3. Deja la skill activada para que Gemini pueda seleccionarla por relevancia.
    Para comprobarla en un chat nuevo, elígela con `/` o `@`, según la interfaz.
 
-Actualiza el ZIP desde la misma revisión de PAIS cuando cambien sus documentos.
+Actualiza el ZIP desde la misma revisión de PAIS cuando cambien sus documentos
+(usa `--force` con `package-skill.py` para sobrescribir el ZIP anterior).
 Si la revisión de Gemini impide la carga, conserva la instrucción base y
 adjunta los documentos permitidos a la conversación cuando los necesites.
 
@@ -20,6 +21,15 @@ adjunta los documentos permitidos a la conversación cuando los necesites.
 [Instrucciones para Gemini](https://support.google.com/gemini/answer/16598625?co=GENIE.Platform%3DDesktop)
 
 ## Gemini CLI
+
+Con tu copia local de PAIS en `$HOME/.pais`, instala o actualiza el bloque
+gestionado en `~/.gemini/GEMINI.md` y la skill en `~/.gemini/skills/pais/`
+(añade `--dry-run` para previsualizar):
+
+- **macOS / Linux Fedora:** `python3 "$HOME/.pais/scripts/install.py" --agent gemini-cli`
+- **Windows 11 (PowerShell):** `py "$HOME\.pais\scripts\install.py" --agent gemini-cli`
+
+Para hacerlo de forma manual:
 
 1. Añade la [instrucción local](README.md#instrucción-para-una-copia-local)
    y el bloque base a `~/.gemini/GEMINI.md`. Puedes importar `BOOTSTRAP.md`,

@@ -1,5 +1,24 @@
 # Codex
 
+## Instalación directa
+
+Con tu copia local de PAIS en `$HOME/.pais`, instala o actualiza el bloque
+compacto en `~/.codex/AGENTS.md` (o `AGENTS.override.md` si ya tiene
+contenido, respetando `CODEX_HOME`) y la skill en `~/.agents/skills/pais/`
+(añade `--dry-run` para previsualizar):
+
+```sh
+# macOS / Linux Fedora
+python3 "$HOME/.pais/scripts/install.py" --agent codex
+```
+
+```powershell
+# Windows 11 (PowerShell)
+py "$HOME\.pais\scripts\install.py" --agent codex
+```
+
+## Instalación manual
+
 1. Usa el [bloque compacto](#contexto-global-compacto) en `~/.codex/AGENTS.md`
    o su equivalente bajo `CODEX_HOME`. Si existe un `AGENTS.override.md` global
    con contenido, úsalo en su lugar.

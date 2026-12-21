@@ -5,17 +5,17 @@ desde una sesión nueva. La skill `pais` aporta los documentos completos cuando 
 agente la selecciona o el usuario la invoca. La disponibilidad global de una skill
 depende de la cuenta o del equipo. El cliente decide cuándo cargar sus referencias.
 
-| Plataforma | Instrucciones de inicio | Skill disponible para el usuario |
-| --- | --- | --- |
-| [ChatGPT](chatgpt.md) | Instrucciones personalizadas. | Menú Skills en cuentas habilitadas. |
-| [Claude](claude.md) | Instrucciones del perfil. | Menú Skills en cuentas habilitadas. |
-| [Claude Code](claude-code.md) | `~/.claude/CLAUDE.md`. | `~/.claude/skills/pais/`. |
-| [Codex](codex.md) | `AGENTS.md` en el directorio personal de Codex. | `~/.agents/skills/pais/`. |
-| [Gemini](gemini.md) | Instrucciones para Gemini Apps o `~/.gemini/GEMINI.md` en CLI. | Menú Skills en Gemini Apps o `~/.gemini/skills/pais/` en CLI. |
-| [Antigravity](agy.md) | `~/.gemini/config/rules/pais.md` con activación permanente. | `~/.gemini/config/skills/pais/`. |
-| [Cursor](cursor.md) | User Rules. | `~/.cursor/skills/pais/`. |
-| [Muse Code](muse.md) | Reglas de usuario de Muse Code. | Instalación con alcance `user`. |
-| [OpenCode](opencode.md) | `~/.config/opencode/AGENTS.md`. | `~/.config/opencode/skills/pais/`. |
+| Plataforma | Instrucciones de inicio | Skill disponible para el usuario | Instalación directa |
+| --- | --- | --- | --- |
+| [ChatGPT](chatgpt.md) | Instrucciones personalizadas. | Menú Skills en cuentas habilitadas. | Manual (`pais.zip` / UI). |
+| [Claude](claude.md) | Instrucciones del perfil. | Menú Skills en cuentas habilitadas. | Manual (`pais-claude.zip` / UI). |
+| [Claude Code](claude-code.md) | `~/.claude/CLAUDE.md`. | `~/.claude/skills/pais/`. | `--agent claude-code` |
+| [Codex](codex.md) | `AGENTS.md` en el directorio personal de Codex. | `~/.agents/skills/pais/`. | `--agent codex` |
+| [Gemini](gemini.md) | Instrucciones para Gemini Apps o `~/.gemini/GEMINI.md` en CLI. | Menú Skills en Gemini Apps o `~/.gemini/skills/pais/` en CLI. | `--agent gemini-cli` (CLI) / `pais.zip` (Apps). |
+| [Antigravity](agy.md) | `~/.gemini/config/rules/pais.md` con activación permanente. | `~/.gemini/config/skills/pais/`. | `--agent antigravity` (alias `agy`) |
+| [Cursor](cursor.md) | User Rules. | `~/.cursor/skills/pais/`. | `--agent cursor` (reglas en UI). |
+| [Muse Code](muse.md) | Reglas de usuario de Muse Code. | Instalación con alcance `user`. | `--agent muse` (skill por CLI propia). |
+| [OpenCode](opencode.md) | `~/.config/opencode/AGENTS.md`. | `~/.config/opencode/skills/pais/`. | `--agent opencode` |
 
 ## Instrucción base permanente
 
@@ -61,9 +61,12 @@ python3 scripts/install.py --agent detected
 En Windows 11 usa `python` o `py` en lugar de `python3`. El instalador admite
 `--agent` repetible (`antigravity`, `agy`, `claude-code`, `codex`, `gemini-cli`,
 `opencode`, `cursor`, `muse`, `detected` o `all`), `--uninstall`, `--dry-run`,
-`--home` y `--pais-root`. Para agentes web (`ChatGPT`, `Claude` y
-`Gemini Apps`) sigue usando la [exportación en ZIP](#exportar-e-instalar-la-skill)
-de `package-skill.py` (que admite `--force` para sobrescribir un ZIP previo).
+`--home` y `--pais-root`. Para pedirle a un agente que ejecute el proceso por
+ti, usa la instrucción lista para copiar de
+[Activar PAIS directo desde cualquier agente](../README.md#activar-pais-directo-desde-cualquier-agente).
+Para agentes web (`ChatGPT`, `Claude` y `Gemini Apps`) sigue usando la
+[exportación en ZIP](#exportar-e-instalar-la-skill) de `package-skill.py`
+(que admite `--force` para sobrescribir un ZIP previo).
 
 ## Exportar e instalar la skill
 

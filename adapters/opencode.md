@@ -1,5 +1,17 @@
 # OpenCode
 
+## Instalación directa
+
+Con tu copia local de PAIS en `$HOME/.pais`, instala o actualiza el bloque
+gestionado en `~/.config/opencode/AGENTS.md` (respeta `XDG_CONFIG_HOME`) y la
+skill en `~/.config/opencode/skills/pais/` (añade `--dry-run` para
+previsualizar):
+
+- **macOS / Linux Fedora:** `python3 "$HOME/.pais/scripts/install.py" --agent opencode`
+- **Windows 11 (PowerShell):** `py "$HOME\.pais\scripts\install.py" --agent opencode`
+
+## Instalación manual
+
 1. Añade la [instrucción base y la referencia local](README.md#instrucción-para-una-copia-local)
    a `~/.config/opencode/AGENTS.md`.
 2. [Exporta la skill](README.md#exportar-e-instalar-la-skill) y descomprime

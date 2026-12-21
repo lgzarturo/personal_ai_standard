@@ -20,6 +20,10 @@
 
 ### Cambiado
 
+- Documentación de instalación global directa en cada adaptador local
+  (`scripts/install.py --agent <nombre>`), actualización de ZIPs con `--force`
+  en adaptadores web y prompt listo para activar PAIS desde cualquier agente.
+
 - Regla explícita de clarificación en `CORE.md`, la instrucción base de
   `adapters/README.md`, el bloque compacto de `adapters/codex.md` y
   `adapters/skills/pais/SKILL.md`: ante dudas relevantes que afecten el plan

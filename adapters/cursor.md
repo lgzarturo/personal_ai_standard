@@ -1,5 +1,18 @@
 # Cursor
 
+## Instalación directa (skill)
+
+Con tu copia local de PAIS en `$HOME/.pais`, instala o actualiza la skill en
+`~/.cursor/skills/pais/` (añade `--dry-run` para previsualizar):
+
+- **macOS / Linux Fedora:** `python3 "$HOME/.pais/scripts/install.py" --agent cursor`
+- **Windows 11 (PowerShell):** `py "$HOME\.pais\scripts\install.py" --agent cursor`
+
+Las **User Rules** se siguen pegando manualmente en la interfaz de Cursor
+(paso 1 abajo).
+
+## Instalación manual
+
 1. En **Customize → Rules → User Rules** añade la
    [instrucción base y la referencia local](README.md#instrucción-para-una-copia-local).
    Esta regla de usuario se aplica a **Agent**.

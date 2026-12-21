@@ -13,6 +13,8 @@
    y de los permisos del espacio de trabajo.
 4. Abre un chat nuevo. Para consultar los documentos completos cuando
    Skills no esté disponible, añádelos como fuentes del proyecto o adjuntos.
+   Para actualizar el ZIP de la skill más adelante, ejecuta
+   `package-skill.py pais.zip --force` desde tu copia local de PAIS.
 
 [Instrucciones personalizadas](https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions) ·
 [Proyectos](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) ·
